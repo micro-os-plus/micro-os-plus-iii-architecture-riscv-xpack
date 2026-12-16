@@ -1,5 +1,5 @@
 {
-  "name": "@micro-os-plus/micro-os-plus-iii-riscv",
+  "name": "@micro-os-plus/micro-os-plus-iii-architecture-riscv",
   "version": "0.1.0",
   "description": "A source code library with µOS++ RISC-V port",
   "main": "",
@@ -14,11 +14,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/micro-os-plus/micro-os-plus-iii-riscv.git"
+    "url": "https://github.com/micro-os-plus/micro-os-plus-iii-architecture-riscv-xpack.git"
   },
-  "homepage": "https://github.com/micro-os-plus/micro-os-plus-iii-riscv",
+  "homepage": "https://github.com/micro-os-plus/micro-os-plus-iii-architecture-riscv-xpack",
   "bugs": {
-    "url": "https://github.com/micro-os-plus/micro-os-plus-iii-riscv/issues"
+    "url": "https://github.com/micro-os-plus/micro-os-plus-iii-architecture-riscv-xpack/issues"
   },
   "keywords": [
     "xpack",
