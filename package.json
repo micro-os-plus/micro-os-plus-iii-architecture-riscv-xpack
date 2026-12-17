@@ -1,7 +1,7 @@
 {
   "name": "@micro-os-plus/micro-os-plus-iii-architecture-riscv",
   "version": "0.1.0",
-  "description": "A source code library with µOS++ RISC-V port",
+  "description": "A source code library with the µOS++ IIIe RISC-V architecture port",
   "main": "",
   "scripts": {
     "npm-install": "npm install",
